@@ -1,0 +1,82 @@
+/* @media(max-width:768px){
+    body,html{
+        width: 100vw;
+
+    }
+    .navbar{
+        position: absolute;
+        padding: 5px;
+        font-size: 8px;
+        width: 100%;
+    }
+    .navlist{
+        visibility: hidden;
+    }
+    .logo{
+        font-size: 25px;
+    }
+   .container{
+    width: 100%;
+   }
+   .btn{
+    visibility: hidden;
+   }
+   .hero{
+    padding: 60px 20px;
+    margin-top: 60px;
+   font-size: 50px;
+   }
+   .text{
+    font-size: 35px;
+   }
+  .hero p{
+  font-size: 15px;
+  padding: 25px 0px;
+  line-height: 20px;
+}
+.btn1{
+    padding: 12px 15px;
+}
+.now{
+left: 85vw;
+width: 40px;
+height: 40px;
+position: fixed;
+}
+.call{
+    height: 40px;
+    width: 40px;
+}
+.profile-pic{
+    top: 70vh;
+    left: 15vw;
+    font-size: 15px;
+}
+.part1{
+    flex-direction: column;
+    align-items: start;
+}
+.left{
+    width: 350px;
+    margin-left: 55px;
+    height: 300px;
+}
+.right{
+    margin-top: 20px;
+    margin-right: 40px;
+   text-align: center;
+}
+.wrapper{
+padding: 5px;
+font-size: 10px;
+}
+#services{
+margin-right: 18vh;
+font-size: 10px;
+}
+#con{
+    font-size: 15px;
+    margin-right: 25vh;
+}
+
+} */

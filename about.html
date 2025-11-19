@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<style>
+  *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body,html{
+    width: 100%;
+    background-color: rgba(224, 224, 239, 0.8);
+    font-family: Open Sans;
+  }
+  .navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    padding: 5px;
+    background-color: rgba(27, 26, 26, 0.408);
+    color: white;
+    justify-content: space-between;
+    box-shadow: 0px 0px 5px 3px rgb(38, 37, 37);
+  }
+ .navlist{
+  color: white;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  margin-left: 26vw;
+  margin-right: 40px;
+ }
+ .logo{
+  font-size: 28px;
+  margin-left: 5vw;
+  transition: 0.3s;
+ }
+ .logo:hover{
+  color: rgb(184, 183, 183);
+ }
+ .navlist li{
+  padding: 20px;
+  list-style: none;
+  font-size: 1.1rem;
+ }
+ .navlist a{
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  padding: 2px;
+ }
+ .navlist a:hover{
+ color: rgb(246, 94, 94);
+ border-bottom: 2px solid rgb(246, 94, 94);
+ }
+.btn{
+  padding: 10px 25px;
+  border-radius: 30px;
+  background-color: rgba(252, 64, 64, 0.986);
+  border: none;
+  margin-right: 80px;
+  cursor: pointer;
+  box-shadow: 0px 0px 5px 3px rgb(83, 83, 77);
+  transition: 0.3s;
+}
+.btn:hover{
+  background-color: rgba(219, 98, 98, 0.986);
+
+}
+button a{
+  text-decoration: none;
+  color: rgb(71, 65, 65);
+  font-size: 18px;
+}
+.container{
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(rgba(0,0,0,0.4)),url(./image/blog4.jpg) no-repeat center/cover;
+}
+font{
+  color: rgb(78, 78, 235); font-size: 35px;text-align: center;
+}
+.hero{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ text-align: center;
+ align-items: center;
+ margin-top: 15vh;
+}
+.text{
+font-size: 8.5rem;
+color: white;
+}
+
+.hero p{
+  font-size: 22px;
+}
+.text{
+  font-size: 7rem;
+  background: linear-gradient(to right,
+  rgb(237, 120, 61),
+  rgb(202, 207, 215),
+  rgb(251, 251, 251),
+  rgb(30, 173, 173),
+  rgb(215, 173, 133)
+);
+background-clip: text;
+color: transparent;
+background-size: 200% auto;
+animation: animate 15s linear infinite;
+}
+@keyframes animate{
+  0%{
+    background-position: 200% 50%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
+}
+.btn1{
+  margin-top: 25px;
+  padding: 18px 45px;
+  background-color: rgba(246, 116, 65, 0.947);
+  box-shadow: none;
+  cursor: pointer;
+  border: none;
+  transition:transform 0.3s;
+}
+.btn1 a{
+  color: rgb(255, 255, 255);
+  font-size: 15PX;
+}
+.btn1:hover{
+  box-shadow: 0px 0px 5px 1px rgb(255, 0, 0);
+  transform: translateY(-3px);
+}
+
+.part1{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 65px;
+}
+.left{
+ background: linear-gradient(rgba(0,0,0,0.5)),url(image/blog10.jpg) no-repeat center/cover;
+  height: 650px;
+  width: 32%;
+}
+.right{
+  margin-left: 60px;
+  width: 55%;
+}
+.right h1{
+  font-size: 3.5rem;
+  font-family: typewritter;
+}
+
+.right p{
+  margin-top: 10px;
+  font-size: 16px;
+}
+footer{
+  margin-top: 60px;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  background-color: rgb(3, 5, 19);
+  height: 12vh;
+ padding: 35px;
+}
+</style>
+<body>
+<div class="container">
+
+    <div class="navbar">
+         <div class="logo"><font>>></font> Meetup.....</div>
+      <ul class="navlist">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn"><a href="login.html" id="link">Login</a></button>
+    </div>
+
+
+  <div class="hero">
+    <h1 class="text">About US</h1>
+    <button class="btn1"><a href="contact.html">Contact Us</a></button>
+  </div>
+</div>
+
+<div class="part1">
+  <div class="left"></div>
+  <div class="right">
+    <h1 style="font-size: 2rem; color: rgb(75, 56, 56);">About</h1>
+    <h1>Golden Rangoli Events</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Praesentium quibusdam repellendus maiores provident laborum. Provident natus impedit atque molestiae maiores debitis neque aliquid magnam commodi sunt praesentium, fugit eius officia consequuntur earum eaque quas exercitationem quam ipsum. Corrupti, vitae laboriosam repudiandae in cum aliquam nobis laborum repellat molestiae recusandae quo. Soluta architecto corrupti, neque earum, ipsa repudiandae labore, dicta obcaecati impedit sapiente non consequuntur tempore sequi? Quis, atque. </p>
+    <p>Cum suscipit nobis reprehenderit odit deleniti soluta, ad placeat non neque cumque dolor voluptatum praesentium. Voluptatum odio debitis soluta ipsum. Sed provident reiciendis, rerum quaerat numquam quo nobis nemo consequuntur. Harum, sequi.</p>
+  </div>
+</div>
+
+  <footer>
+    <p>© 2025 <font style="font-size: 18px;">>></font>Meetup.....  &nbsp; All rights reserved.</p>
+  </footer>
+</body>
+</html>

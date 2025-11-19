@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+   body,html{
+    width: 100%;
+    font-family: Open Sans;
+     background-color: #413c3c;
+  }
+    .navbar{
+      position: fixed;
+      width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    background-color: #2222226f;
+    color: white;
+    justify-content: space-between;
+    box-shadow: 0px 0px 5px 3px rgb(38, 37, 37);
+  }
+ .navlist{
+  color: white;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  margin-left: 26vw;
+  margin-right: 40px;
+ }
+ .logo{
+  font-size: 28px;
+  margin-left: 5vw;
+  transition: 0.3s;
+ }
+ .logo:hover{
+  color: rgb(184, 183, 183);
+ }
+ .navlist li{
+  padding: 20px;
+  list-style: none;
+  font-size: 1.1rem;
+ }
+ .navlist a{
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  padding: 2px;
+ }
+ .navlist a:hover{
+ color: rgb(246, 94, 94);
+ border-bottom: 2px solid rgb(246, 94, 94);
+ }
+.btn{
+  padding: 10px 25px;
+  border-radius: 30px;
+  background-color: rgba(252, 64, 64, 0.986);
+  border: none;
+  margin-right: 80px;
+  cursor: pointer;
+  box-shadow: 0px 0px 5px 3px rgb(83, 83, 77);
+  transition: 0.3s;
+}
+.btn:hover{
+  background-color: rgba(219, 98, 98, 0.986);
+
+}
+button a{
+  text-decoration: none;
+  color: rgb(71, 65, 65);
+  font-size: 18px;
+}
+   .signup-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 70vh;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    .signup-form {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .signup-form h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 25px;
+      color: #222;
+      font-weight: 700;
+    }
+
+    .signup-form input {
+      padding: 12px 15px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      width: 100%;
+      font-size: 16px;
+    }
+
+    .signup-form button {
+      width: 100%;
+      padding: 12px;
+      background-color: #f39c12;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .signup-form button:hover {
+      background-color: #e67e22;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .signup-form p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .signup-form p a {
+      color: #f39c12;
+      text-decoration: none;
+      font-weight: 500;
+    }
+.container{
+  height: 10vh;
+}
+    footer{
+  margin-top: 60px;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  background-color: rgb(3, 5, 19);
+  height: 12vh;
+ padding: 35px;
+}
+</style>
+<body>
+  <div class="container">
+  <div class="navbar">
+         <div class="logo"><font>>></font> Meetup.....</div>
+      <ul class="navlist">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn"><a href="login.html" id="link">Login</a></button>
+    </div>
+</div>
+
+    <section class="signup-section">
+    <form class="signup-form">
+      <h2>Sign Up</h2>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button type="submit">Sign Up</button>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 <font style="font-size: 18px;">>></font>Meetup.....  &nbsp; All rights reserved.</p>
+  </footer>
+</body>
+</html>
